@@ -1,0 +1,31 @@
+name: Next-js With Artifacts & Caching
+
+on: 
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v6
+
+      - name: set-up nodejs
+        uses: actions/setup-node@v6.5.0
+        with:
+          node-version: 22.x
+          cach: 'npm'
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: build next js
+        run: npm run build
+
+      - name: upload on  Artifacts
+        uses: actions/upload-artifact@v7.0.1
+        with:
+          name: next-js build
+          path: out/
