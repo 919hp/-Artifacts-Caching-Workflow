@@ -1,0 +1,6 @@
+{
+  "name": "Phone Price Tracker",
+  "description": "Comprehensive smartphone price tracking application featuring historical price charts, store comparisons, price drop alerts, deal analytics, and AI phone buying recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
